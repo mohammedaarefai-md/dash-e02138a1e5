@@ -1,21 +1,8 @@
 {
- "generated_on": "2026-12-02",
- "generated_at": "12:45",
+ "generated_on": "2026-12-03",
+ "generated_at": "06:50",
  "rule": "drop past events; even_day=true fits on-call pattern; price shown as on listing, or marked unconfirmed",
  "events": [
-  {
-   "date": "2026-12-02",
-   "time": "20:00",
-   "name": "Boosh Bashasha (Talking Stage)",
-   "venue": "Theatro Arkan",
-   "price": "550 - 850 جنيه",
-   "url": "https://www.ticketsmarche.com/event/Boosh-Bashasha_9697",
-   "type": "كوميديا",
-   "even_day": true,
-   "note": "",
-   "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
-  },
   {
    "date": "2026-12-03",
    "time": "17:00",
@@ -27,20 +14,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "22:30",
-   "name": "Ghostly Kisses",
-   "venue": "Zed Zayed",
-   "price": "2000 - 3000 جنيه",
-   "url": "https://www.ticketsmarche.com/event/Ghostly_Kisses_9054",
-   "type": "حفلة",
-   "even_day": true,
-   "note": "",
-   "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-04",
@@ -53,20 +28,36 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-04",
    "time": "21:00",
    "name": "Made in Egypt Showcase",
    "venue": "CJC العجوزة",
-   "price": "سعر غير موجود في صفحة التذاكر (غير مؤكد)",
+   "price": "غير مؤكد",
    "url": "https://haflaradar.com/event/2026-12-04-made-in-egypt-showcase-cairo/",
    "type": "نايت لايف",
    "even_day": true,
    "note": "مصدر طرف ثالث، مش على TicketsMarche. 23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "غير مؤكد (لا سعر في أي مصدر لقيته)"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "22:30",
+   "name": "Ghostly Kisses",
+   "venue": "Zed Zayed",
+   "price": "2000 - 3000 جنيه",
+   "url": "https://www.ticketsmarche.com/event/Ghostly_Kisses_9054",
+   "type": "حفلة",
+   "even_day": true,
+   "note": "",
+   "source": "TicketsMarche listing",
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-05",
@@ -79,7 +70,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-06",
@@ -92,7 +84,8 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-08",
@@ -105,20 +98,22 @@
    "even_day": true,
    "note": "23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-08",
    "time": "20:00",
    "name": "عمر خيرت",
    "venue": "دار الأوبرا، المسرح الكبير",
-   "price": "سعر غير مؤكد (صفحة الأوبرا بلا سعر، مصادر تانية 1750-3200)",
-   "url": "https://www.cairoopera.org/%D8%A7%D9%84%D8%AD%D9%81%D9%84%D8%A7%D8%AA/%D8%B9%D9%85%D8%B1-%D8%AE%D9%8A%D8%B1%D8%AA8-12/",
+   "price": "1750 - 3200 جنيه (حسب الوطن 30/11 وKairooo، مش من الأوبرا أو تذكرتي: غير مؤكد رسميًا)",
+   "url": "https://www.elwatannews.com/news/details/8407170",
    "type": "حفلة",
    "even_day": true,
-   "note": "الموعد من الأوبرا الرسمي",
+   "note": "الموعد من الأوبرا الرسمي. الفئات حسب الوطن: 1750 (جانبي) إلى 3200 (أوركسترا). https://www.elwatannews.com/news/details/8407170",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "غير مؤكد (مصدران ثانويان متطابقان)"
   },
   {
    "date": "2026-12-10",
@@ -131,7 +126,8 @@
    "even_day": true,
    "note": "الأبواب تقفل 7:30",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-10",
@@ -144,7 +140,8 @@
    "even_day": true,
    "note": "23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-10",
@@ -157,7 +154,8 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-10",
@@ -170,7 +168,8 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-11",
@@ -183,7 +182,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-11",
@@ -196,7 +196,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-12",
@@ -209,7 +210,8 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-16",
@@ -222,7 +224,8 @@
    "even_day": true,
    "note": "إسكندرية",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-17",
@@ -235,7 +238,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-18",
@@ -248,7 +252,8 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-19",
@@ -261,7 +266,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-21",
@@ -274,7 +280,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-23",
@@ -287,7 +294,8 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
   },
   {
    "date": "2026-12-26",
@@ -300,7 +308,22 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-02"
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من صفحة التذاكر"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "19:30",
+   "name": "Vyrus X Boom Room",
+   "venue": "Boom Room، مدينتي",
+   "price": "450 جنيه",
+   "url": "https://www.ticketsmarche.com/event/Vyrus_9862",
+   "type": "حفلة",
+   "even_day": false,
+   "note": "",
+   "source": "TicketsMarche listing",
+   "read_on": "2026-12-03",
+   "price_status": "مؤكد من قائمة التذاكر"
   }
  ]
 }
