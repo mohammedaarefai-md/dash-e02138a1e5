@@ -1,22 +1,8 @@
 {
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "generated_at": "06:50",
  "rule": "drop past events; even_day=true fits on-call pattern; price shown as on listing, or marked unconfirmed",
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": "17:00",
-   "name": "Amr Diab Live",
-   "venue": "Al Manara Arena",
-   "price": "1350 - 19000 جنيه",
-   "url": "https://www.ticketsmarche.com/event/amr-diab-live_9534",
-   "type": "حفلة",
-   "even_day": false,
-   "note": "",
-   "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
-   "price_status": "مؤكد من صفحة التذاكر"
-  },
   {
    "date": "2026-12-04",
    "time": "16:00",
@@ -28,7 +14,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -42,7 +28,7 @@
    "even_day": true,
    "note": "مصدر طرف ثالث، مش على TicketsMarche. 23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "غير مؤكد (لا سعر في أي مصدر لقيته)"
   },
   {
@@ -56,7 +42,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -64,13 +50,13 @@
    "time": "19:00",
    "name": "Saint Levant",
    "venue": "Zed Zayed",
-   "price": "2500 - 5750 جنيه",
+   "price": "3750 - 7000 جنيه",
    "url": "https://www.ticketsmarche.com/event/saint_levant_9629",
    "type": "حفلة",
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -84,7 +70,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -98,7 +84,7 @@
    "even_day": true,
    "note": "23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -112,7 +98,7 @@
    "even_day": true,
    "note": "الموعد من الأوبرا الرسمي. الفئات حسب الوطن: 1750 (جانبي) إلى 3200 (أوركسترا). https://www.elwatannews.com/news/details/8407170",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "غير مؤكد (مصدران ثانويان متطابقان)"
   },
   {
@@ -126,7 +112,7 @@
    "even_day": true,
    "note": "الأبواب تقفل 7:30",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -140,7 +126,7 @@
    "even_day": true,
    "note": "23+، هوية أصلية، أزواج أو مجموعات مختلطة فقط (قيد دخول)",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -154,7 +140,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -168,7 +154,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -182,7 +168,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -196,7 +182,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -210,7 +196,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -224,7 +210,7 @@
    "even_day": true,
    "note": "إسكندرية",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -238,7 +224,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -252,7 +238,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -266,7 +252,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -280,7 +266,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -294,7 +280,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -308,7 +294,7 @@
    "even_day": true,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من صفحة التذاكر"
   },
   {
@@ -322,7 +308,7 @@
    "even_day": false,
    "note": "",
    "source": "TicketsMarche listing",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-04",
    "price_status": "مؤكد من قائمة التذاكر"
   }
  ]
